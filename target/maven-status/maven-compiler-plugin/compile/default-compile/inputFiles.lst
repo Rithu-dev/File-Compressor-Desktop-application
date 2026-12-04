@@ -1,0 +1,16 @@
+C:\Users\grith\Documents\fileCompressTool\file-toolkit\src\main\java\com\filetools\App.java
+C:\Users\grith\Documents\fileCompressTool\file-toolkit\src\main\java\com\filetools\compress\CompressorRegistry.java
+C:\Users\grith\Documents\fileCompressTool\file-toolkit\src\main\java\com\filetools\compress\CompressTool.java
+C:\Users\grith\Documents\fileCompressTool\file-toolkit\src\main\java\com\filetools\compress\FileCompressor.java
+C:\Users\grith\Documents\fileCompressTool\file-toolkit\src\main\java\com\filetools\compress\ImageCompressor.java
+C:\Users\grith\Documents\fileCompressTool\file-toolkit\src\main\java\com\filetools\compress\ImageUtil.java
+C:\Users\grith\Documents\fileCompressTool\file-toolkit\src\main\java\com\filetools\compress\OfficeCompressor.java
+C:\Users\grith\Documents\fileCompressTool\file-toolkit\src\main\java\com\filetools\compress\PdfCompressor.java
+C:\Users\grith\Documents\fileCompressTool\file-toolkit\src\main\java\com\filetools\compress\Quality.java
+C:\Users\grith\Documents\fileCompressTool\file-toolkit\src\main\java\com\filetools\compress\Settings.java
+C:\Users\grith\Documents\fileCompressTool\file-toolkit\src\main\java\com\filetools\compress\Sizes.java
+C:\Users\grith\Documents\fileCompressTool\file-toolkit\src\main\java\com\filetools\compress\TargetSizeSearch.java
+C:\Users\grith\Documents\fileCompressTool\file-toolkit\src\main\java\com\filetools\compress\ZipCompressor.java
+C:\Users\grith\Documents\fileCompressTool\file-toolkit\src\main\java\com\filetools\FilePicker.java
+C:\Users\grith\Documents\fileCompressTool\file-toolkit\src\main\java\com\filetools\pdf\ImageToPdfTool.java
+C:\Users\grith\Documents\fileCompressTool\file-toolkit\src\main\java\com\filetools\Tool.java
